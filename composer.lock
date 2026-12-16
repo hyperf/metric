@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "60d230790b3107f97e331017e86b7837",
+    "content-hash": "0961e436f91db24e457c16c1407a6834",
     "packages": [
         {
             "name": "doctrine/inflector",
